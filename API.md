@@ -10,17 +10,6 @@ Browsable API available at:
 
 ### USERS
 * `../api/users/login`  - POST { "username": "", "password": "" }
-* RESPONSE:
-* `{
-    "token": "",
-  *  "user": {
-  *      "username": "",
-  *      "user_id": ,
-   *     "email": "",
-   *     "department": "",
-    *    "specialization": ""
-    }`
-
 * `../api/users/register/`  - POST 
 * `../api/users/token-refresh/`  - POST 
 * `../api/users/token-verify/`  - POST 
