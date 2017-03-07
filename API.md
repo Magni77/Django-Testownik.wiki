@@ -11,13 +11,14 @@ Browsable API available at:
 ### USERS
 
 * `../api/users/`  - GET - Users list
-* `../api/users/<username>`  - GET PUT DELETE - Users details, //Let me know if you prefer user's <id>'s
+* `../api/users/<username>`  - GET PUT DELETE - Users details, //Let me know if you prefer user's id's
 
 * `../api/users/login`  - POST { "username": "", "password": "" }
 * `../api/users/register/`  - POST 
 * `../api/users/token-refresh/`  - POST 
 * `../api/users/token-verify/`  - POST 
 
+* `../api/users/<username>/change-password/` POST  //Max 15 chars //TODO More validation/ 
 
    
 
