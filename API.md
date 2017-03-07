@@ -9,10 +9,15 @@ Browsable API available at:
 * `../api/answers/create/`  - POST
 
 ### USERS
+
+* `../api/users/`  - GET - Users list
+* `../api/users/<username>`  - GET PUT DELETE - Users list, //Let me know if you prefer user's <id>'s
+
 * `../api/users/login`  - POST { "username": "", "password": "" }
 * `../api/users/register/`  - POST 
 * `../api/users/token-refresh/`  - POST 
 * `../api/users/token-verify/`  - POST 
+
 
    
 
