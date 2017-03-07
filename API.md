@@ -19,6 +19,12 @@ Browsable API available at:
 * `../api/users/token-verify/`  - POST 
 
 * `../api/users/<username>/change-password/` POST  //Max 15 chars //TODO More validation/ 
+` "password": [
+        "To pole jest wymagane."
+    ],
+    "password2": [
+        "To pole jest wymagane."
+    ]`
 
    
 
