@@ -11,7 +11,7 @@ Browsable API available at:
 ### USERS
 
 * `../api/users/`  - GET - Users list
-* `../api/users/<username>`  - GET PUT DELETE - Users list, //Let me know if you prefer user's <id>'s
+* `../api/users/<username>`  - GET PUT DELETE - Users details, //Let me know if you prefer user's <id>'s
 
 * `../api/users/login`  - POST { "username": "", "password": "" }
 * `../api/users/register/`  - POST 
