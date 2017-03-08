@@ -22,5 +22,11 @@ Browsable API available at:
 ` "password": '', "password2": ''`
 
    
+### Learning Sessions
+* `../api/learn/`  - GET logged user learning sessions
+* `../api/learn/<id>` - GET - spec info
+* `../api/learn/<id>/statistics/` - GET specific learnig sessions questions with replies and attemps
+
+
 
 
