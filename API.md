@@ -1,5 +1,18 @@
 ## API
 
+##Update 11.03.2017
+Documentation available at `../api/docs/`
+
++
+
+* `../api/users/login`  - POST { "username": "", "password": "" }
+* `../api/users/register/`  - POST 
+* `../api/users/token-refresh/`  - POST 
+* `../api/users/token-verify/`  - POST 
+
+
+
+
 Browsable API available at:
 
 * `../api/tests/`  - List of tests- GET
