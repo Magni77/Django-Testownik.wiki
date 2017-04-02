@@ -1,25 +1,38 @@
 ## API
 
-##Update 11.03.2017
+
+
+
 Documentation available at `../api/docs/`
 
 +
 
-* `../api/users/login`  - POST { "username": "", "password": "" }
-* `../api/users/register/`  - POST 
-* `../api/users/token-refresh/`  - POST 
-* `../api/users/token-verify/`  - POST 
-
-
-
-## Old one:
-Browsable API available at:
-
+### TESTS
 * `../api/tests/`  - List of tests- GET
 * `../api/tests/<ID>` - Test details/delete/edit - GET, PUT, DELETE
-* `../api/tests/create/` - POST
-* `../api/questions/create/`  - POST
-* `../api/answers/create/`  - POST
+* `../api/tests/<ID>/questions/` - List of questions - GET, POST
+* `../api/tests/<ID>/questions/<ID>/` - Detail of specific question - GET, PUT, DELETE
+* `../api/tests/<ID>/questions/<ID>/answers/`  List of answers - GET, POST
+* `../api/tests/<ID>/questions/<ID>/answers/<ID>`  -  Detail of specific answer - GET, PUT, DELETE
+``
+* `../api/tests/<ID>/comments` - GET, POST
+Example GET:
+>`
+    {
+        "content": "Super test!",
+        "date": "2017-04-02T16:35:30.380445Z",
+        "user": "TestUser"
+    },`
+Example POST  `{
+    "content": "",
+    "user": nul  }`
+
+* `../api/tests/<ID>/mark` - GET, POST
+* `../api/tests/<ID>/mark/average` - GET
+
+
+
+
 
 ### USERS
 
@@ -41,9 +54,4 @@ Browsable API available at:
 * `../api/learn/`  - GET logged user learning sessions
 * `../api/learn/<id>` - GET - spec info
 * `../api/learn/<id>/statistics/` - GET specific learnig sessions questions with replies and attemps
-
-
-
-
-
 
