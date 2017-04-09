@@ -54,4 +54,7 @@ Example POST  `{
 * `../api/learn/`  - GET logged user learning sessions
 * `../api/learn/<id>` - GET - spec info
 * `../api/learn/<id>/statistics/` - GET specific learnig sessions questions with replies and attemps
+* `../api/learn/<id>/statistics/<id>` - GET specific question statistics
+* `../api/learn/<id>/statistics/<id>/correct|wrong` - GET adds correct_answers += 1 | wrong_answers += 1
+
 
